@@ -1,0 +1,8 @@
+akshare>=1.14.0
+openpyxl
+pandas
+mplfinance
+matplotlib
+streamlit>=1.30.0
+dashscope
+Pillow
